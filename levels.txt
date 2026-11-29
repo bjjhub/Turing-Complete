@@ -1,0 +1,52 @@
+"double_number",true,"Default",
+"byte_mux",true,"swich 1",33&2&1|
+"ram_component",true,"Default 1",524&7&1|
+"not_gate",true,"Default",1&1&1|
+"overture_3_immediates",true,"Default",
+"byte_adder",true,"Default",104&48&1|
+"dependency",true,"Default",
+"saving_bytes",true,"Default",112&6&1|
+"sandbox",false,"Default",
+"overture_decoder",true,"Default",
+"decoder_2",true,"Default",6&2&1|
+"overture_1_registers",true,"Default",
+"overture_4_program",true,"Default",
+"or_gate_3",true,"Default",2&2&1|
+"counter",true,"Default 1",249&56&1|
+"second_tick",true,"Default",
+"overture_alu_2",true,"Default 1",523&98&1|
+"decoder_3",true,"Default",27&4&1|
+"and_gate_3",true,"Default",2&2&1|
+"saving_gracefully",true,"Default",14&6&1|
+"logic_gate_racer",true,"Default",
+"overture_alu_1",true,"Default",148&4&1|
+"decoder_1",true,"not",1&1&1|
+"or_gate",true,"Default",
+"byte_nand",true,"Default",16&2&1|
+"and_gate",true,"Default",
+"nand_gate",true,"Default",
+"double_buffer",true,"Default",
+"binary_racer",true,"Default",
+"preview_architecture",false,"542/多项式绘图器",
+"signed_negator",true,"Default 1",112&49&1|
+"bit_inverter",true,"Default",5&3&1|
+"xor_gate",true,"FOUR_NAND",4&3&1|
+"overture_conditions",true,"Default 1",139&8&1|140&7&1|
+"foundry",true,"Default",
+"overture_2_alu",true,"Default",
+"odd_ticks",true,"Default",
+"full_adder",true,"fulladder 1",13&6&1|
+"any_doubles",true,"Default",
+"counting_signals",true,"cnt 1",
+"bit_adder",true,"Default",6&3&1|
+"overture_5_conditionals",true,"Default",
+"xnor",true,"Default",10&6&1|
+"introduction",true,"Default",
+"binary_programming",false,"Default",
+"always_on",true,"Default",
+"bit_switch",true,"XOR",
+"the_bus",true,"Default",
+"nor_gate",true,"Default",
+"byte_not",true,"Default",8&1&1|
+"negative_numbers",true,"Default",
+"odd_number_of_signals",true,"Default",
